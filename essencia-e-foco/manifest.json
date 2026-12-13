@@ -1,0 +1,88 @@
+{
+  "itens": [
+    {
+      "id": "S1-01",
+      "arquivo": "fila/2026-12-14_reel_disciplina_rotina-vence-motivacao.mp4",
+      "capa": "fila/2026-12-14_reel_disciplina_rotina-vence-motivacao.jpg",
+      "formato": "reel",
+      "pilar": "disciplina",
+      "legenda": "Motivação não chega ao fim do mês. Rotina chega.\n\nVontade some no terceiro dia de cansaço. Horário marcado, não. Por isso quem termina as coisas raramente é o mais animado: é o que tem dia e hora para fazer.\n\nSalva para reler no dia em que a vontade não aparecer.\n\n— Essência & Foco\n\n#disciplina #rotina #constancia #habitos #produtividade #foco",
+      "data": "2026-12-14",
+      "hora": "20:00",
+      "trilha": "Foco Inabalável & Maestria",
+      "status": "pendente"
+    },
+    {
+      "id": "S1-02",
+      "arquivo": "fila/2026-12-15_reel_relacoes_amor-nao-e-adivinhar.mp4",
+      "capa": "fila/2026-12-15_reel_relacoes_amor-nao-e-adivinhar.jpg",
+      "formato": "reel",
+      "pilar": "relacoes",
+      "legenda": "Amor não é adivinhar o que o outro sente. É perguntar.\n\nEsperar que a pessoa perceba sozinha parece romântico. Na prática, vira mágoa guardada e cobrança na hora errada. Dizer \"isso me chateou\" cedo evita a briga grande depois.\n\nVocê costuma falar na hora ou espera o outro perceber?\n\n— Essência & Foco\n\n#relacionamento #comunicacao #casal #amor #maturidadeemocional",
+      "data": "2026-12-15",
+      "hora": "16:00",
+      "trilha": "Harmonia & Conexão Real",
+      "status": "pendente"
+    },
+    {
+      "id": "S1-03",
+      "arquivo": "fila/2026-12-16_reel_mente_nem-toda-provocacao-pede-resposta.mp4",
+      "capa": "fila/2026-12-16_reel_mente_nem-toda-provocacao-pede-resposta.jpg",
+      "formato": "reel",
+      "pilar": "mente",
+      "legenda": "Você não precisa responder a tudo que te provoca.\n\nCada resposta a quem só quer discutir custa energia que ia para o que importa. Não responder não é fraqueza. É escolher onde sua atenção vai morar hoje.\n\nManda para quem gasta energia demais se explicando.\n\n— Essência & Foco\n\n#paz #inteligenciaemocional #autocontrole #saudemental #limites #mente",
+      "data": "2026-12-16",
+      "hora": "20:00",
+      "trilha": "Clareza Mental & Despertar",
+      "status": "pendente"
+    },
+    {
+      "id": "S1-04",
+      "arquivo": "fila/2026-12-17_reel_disciplina_excesso-de-prioridade.mp4",
+      "capa": "fila/2026-12-17_reel_disciplina_excesso-de-prioridade.jpg",
+      "formato": "reel",
+      "pilar": "disciplina",
+      "legenda": "Não é falta de tempo. É excesso de prioridade.\n\nSe dez coisas são importantes, nenhuma é. A meta que muda sua vida perde todo dia para o que grita mais alto. Cortar compromisso também é trabalho.\n\nQual compromisso você vai cortar esta semana?\n\n— Essência & Foco\n\n#foco #prioridades #gestaodotempo #produtividade #metas #disciplina",
+      "data": "2026-12-17",
+      "hora": "16:00",
+      "trilha": "Foco Inabalável & Maestria",
+      "status": "pendente"
+    },
+    {
+      "id": "S1-05",
+      "arquivo": "fila/2026-12-18_reel_relacoes_desculpa-salva-a-relacao.mp4",
+      "capa": "fila/2026-12-18_reel_relacoes_desculpa-salva-a-relacao.jpg",
+      "formato": "reel",
+      "pilar": "relacoes",
+      "legenda": "Pedir desculpa não é perder a discussão. É salvar a relação.\n\nDepois de uma briga, ninguém lembra quem tinha razão. Lembra de quem voltou primeiro. O orgulho ganha a briga e perde a pessoa.\n\nManda para alguém que precisa ler isso hoje.\n\n— Essência & Foco\n\n#relacionamento #perdao #casal #orgulho #maturidadeemocional",
+      "data": "2026-12-18",
+      "hora": "20:00",
+      "trilha": "Maturidade & Diálogo Honesto",
+      "status": "pendente"
+    },
+    {
+      "id": "S1-06",
+      "arquivo": "fila/2026-12-19_reel_mente_comeco-e-o-meio-dos-outros.mp4",
+      "capa": "fila/2026-12-19_reel_mente_comeco-e-o-meio-dos-outros.jpg",
+      "formato": "reel",
+      "pilar": "mente",
+      "legenda": "Comparar o seu começo com o meio de alguém é injusto com você.\n\nVocê vê o resultado do outro e os seus bastidores ao mesmo tempo. A conta nunca fecha. Compare você com você de seis meses atrás. Essa comparação é justa.\n\nSalva para reler quando bater a comparação.\n\n— Essência & Foco\n\n#comparacao #autoestima #mentalidade #crescimentopessoal #paciencia",
+      "data": "2026-12-19",
+      "hora": "16:00",
+      "trilha": "Constância Silenciosa (1% Todo Dia)",
+      "status": "pendente"
+    },
+    {
+      "id": "S1-07",
+      "arquivo": "fila/2026-12-20_reel_disciplina_respeito-vem-da-palavra-cumprida.mp4",
+      "capa": "fila/2026-12-20_reel_disciplina_respeito-vem-da-palavra-cumprida.jpg",
+      "formato": "reel",
+      "pilar": "disciplina",
+      "legenda": "Respeito no trabalho não vem do cargo. Vem da palavra cumprida.\n\nCargo dá autoridade no papel. Confiança vem de outra coisa: entregar o que prometeu, no prazo que prometeu, sem precisar ser cobrado. É simples e é raro.\n\nO que mais te faz confiar em alguém no trabalho?\n\n— Essência & Foco\n\n#lideranca #carreira #confianca #profissionalismo #trabalho #gestao",
+      "data": "2026-12-20",
+      "hora": "20:00",
+      "trilha": "Execução Silenciosa & Strings",
+      "status": "pendente"
+    }
+  ]
+}
