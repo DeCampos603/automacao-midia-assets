@@ -1,0 +1,33 @@
+{
+  "conta": "@kilo.auto",
+  "itens": [
+    {
+      "id": "KI-01",
+      "arquivo": "fila/2027-01-05_reel_luz-da-injecao.mp4",
+      "capa": "fila/2027-01-05_reel_luz-da-injecao.jpg",
+      "formato": "reel",
+      "legenda": "Essa luz amarela acendeu no painel. E agora?\n\nAcendeu um instante e apagou: normal. Ficou acesa: marque a oficina. Está piscando: procure a oficina o quanto antes. Confira também o manual do seu carro, porque o aviso pode mudar de um modelo para outro.\n\nQual é o seu carro? Me conta no Direct.\n\n#luzdainjecao #manutencaoautomotiva #carrousado #motoristadeaplicativo #dicasautomotivas",
+      "data": "2027-01-05",
+      "hora": "19:00",
+      "status": "pendente"
+    },
+    {
+      "id": "KI-02",
+      "arquivos": [
+        "fila/2027-01-09_carrossel_carro-parado-vence-revisao_01.jpg",
+        "fila/2027-01-09_carrossel_carro-parado-vence-revisao_02.jpg",
+        "fila/2027-01-09_carrossel_carro-parado-vence-revisao_03.jpg",
+        "fila/2027-01-09_carrossel_carro-parado-vence-revisao_04.jpg",
+        "fila/2027-01-09_carrossel_carro-parado-vence-revisao_05.jpg",
+        "fila/2027-01-09_carrossel_carro-parado-vence-revisao_06.jpg",
+        "fila/2027-01-09_carrossel_carro-parado-vence-revisao_07.jpg"
+      ],
+      "capa": "fila/2027-01-09_carrossel_carro-parado-vence-revisao_01.jpg",
+      "formato": "carrossel",
+      "legenda": "Rodou pouco este ano? O carro vence revisão do mesmo jeito.\n\nÓleo, fluido de freio, líquido de arrefecimento e os dois prazos do GNV contam em anos, além do km. Os prazos do post são do manual do Astra 2.0 8V e das regras do GNV. Confira os do seu carro.\n\nSalva para não esquecer a próxima revisão.\n\n#revisaodocarro #trocadeoleo #gnv #manutencaopreventiva #carrousado",
+      "data": "2027-01-09",
+      "hora": "10:00",
+      "status": "pendente"
+    }
+  ]
+}

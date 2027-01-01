@@ -1,0 +1,33 @@
+{
+  "conta": "@encante_convite",
+  "itens": [
+    {
+      "id": "EN-01",
+      "arquivos": [
+        "fila/2027-01-06_carrossel_ninguem-confirmou-presenca_01.jpg",
+        "fila/2027-01-06_carrossel_ninguem-confirmou-presenca_02.jpg",
+        "fila/2027-01-06_carrossel_ninguem-confirmou-presenca_03.jpg",
+        "fila/2027-01-06_carrossel_ninguem-confirmou-presenca_04.jpg",
+        "fila/2027-01-06_carrossel_ninguem-confirmou-presenca_05.jpg",
+        "fila/2027-01-06_carrossel_ninguem-confirmou-presenca_06.jpg",
+        "fila/2027-01-06_carrossel_ninguem-confirmou-presenca_07.jpg"
+      ],
+      "capa": "fila/2027-01-06_carrossel_ninguem-confirmou-presenca_01.jpg",
+      "formato": "carrossel",
+      "legenda": "A festa chegando, o buffet pedindo o número e metade do grupo só visualizou.\n\nEscrevi 5 mensagens para você copiar, da hora de mandar o convite até o dia seguinte. A terceira é a que mais ajuda: ela deixa a pessoa dizer \"não vou\" sem constrangimento.\n\nManda para uma mãe que está organizando festa 💜\n\n#festainfantil #organizacaodefesta #conviteanimado #aniversarioinfantil #dicasdefesta",
+      "data": "2027-01-06",
+      "hora": "12:00",
+      "status": "pendente"
+    },
+    {
+      "id": "EN-02",
+      "arquivo": "fila/2027-01-08_reel_festa-comeca-no-convite.mp4",
+      "capa": "fila/2027-01-08_reel_festa-comeca-no-convite.jpg",
+      "formato": "reel",
+      "legenda": "A festa começa quando o convite chega 🐳\n\nEste é do tema Fundo do Mar. O seu leva o tema da sua festa, a foto de quem faz aniversário e música. Fica pronto em 1 dia útil depois que você manda a foto, os dados e o sinal.\n\nQual é o tema da sua festa? Me conta no Direct.\n\n#conviteanimado #conviteemvideo #convitedigital #festafundodomar #festainfantil",
+      "data": "2027-01-08",
+      "hora": "18:00",
+      "status": "pendente"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "conta": "@flowlanding.br",
+  "itens": [
+    {
+      "id": "FL-01",
+      "arquivos": [
+        "fila/2027-01-04_carrossel_site-aparece-no-google_01.jpg",
+        "fila/2027-01-04_carrossel_site-aparece-no-google_02.jpg",
+        "fila/2027-01-04_carrossel_site-aparece-no-google_03.jpg",
+        "fila/2027-01-04_carrossel_site-aparece-no-google_04.jpg",
+        "fila/2027-01-04_carrossel_site-aparece-no-google_05.jpg",
+        "fila/2027-01-04_carrossel_site-aparece-no-google_06.jpg",
+        "fila/2027-01-04_carrossel_site-aparece-no-google_07.jpg",
+        "fila/2027-01-04_carrossel_site-aparece-no-google_08.jpg",
+        "fila/2027-01-04_carrossel_site-aparece-no-google_09.jpg"
+      ],
+      "capa": "fila/2027-01-04_carrossel_site-aparece-no-google_01.jpg",
+      "formato": "carrossel",
+      "legenda": "Seu site está no ar. Mas ele aparece no Google?\n\nSeparei 6 coisas que você confere sozinho, pelo celular, antes de pagar alguém. A primeira leva dez segundos: pesquise site:suaempresa.com.br e veja o que volta.\n\nQuer que eu confira o seu? Comenta SITE que eu olho 3 pontos e te respondo no Direct, sem custo.\n\n#seo #sitesprofissionais #pequenosnegocios #marketinglocal #googlemeunegocio",
+      "data": "2027-01-04",
+      "hora": "18:00",
+      "status": "pendente"
+    },
+    {
+      "id": "FL-02",
+      "arquivo": "fila/2027-01-07_reel_teste-dos-5-segundos.mp4",
+      "capa": "fila/2027-01-07_reel_teste-dos-5-segundos.jpg",
+      "formato": "reel",
+      "legenda": "Seu anúncio está bom. Sua página é que perde a venda.\n\nMostre a página para alguém que não conhece a empresa, conte até cinco e esconda a tela. Se a pessoa não souber dizer o que você vende, para quem e onde tocar, você achou por onde começar.\n\nComenta PÁGINA que eu olho a sua.\n\n#landingpage #trafegopago #pequenosnegocios #conversao #marketingdigital",
+      "data": "2027-01-07",
+      "hora": "18:00",
+      "status": "pendente"
+    }
+  ]
+}
