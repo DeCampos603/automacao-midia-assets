@@ -83,6 +83,90 @@
       "hora": "20:00",
       "trilha": "Execução Silenciosa & Strings",
       "status": "pendente"
+    },
+    {
+      "id": "S2-01",
+      "arquivo": "fila/2027-01-04_reel_disciplina_o-teste-e-o-dia-vinte.mp4",
+      "capa": "fila/2027-01-04_reel_disciplina_o-teste-e-o-dia-vinte.jpg",
+      "formato": "reel",
+      "pilar": "disciplina",
+      "legenda": "Começar em janeiro é fácil. O teste é o dia vinte.\n\nNa primeira semana todo mundo tem energia. Depois volta o trânsito, o cansaço, a conta para pagar. A meta que sobrevive é a que cabe num dia ruim: dez minutos, uma página, uma volta no quarteirão.\n\nQual é a sua versão de dia ruim? Escreve aqui.\n\n— Essência & Foco\n\n#metas2027 #disciplina #habitos #constancia #rotina #foco",
+      "data": "2027-01-04",
+      "hora": "20:00",
+      "trilha": "Foco Inabalável & Maestria",
+      "status": "pendente"
+    },
+    {
+      "id": "S2-02",
+      "arquivo": "fila/2027-01-05_reel_relacoes_quem-aparece-num-dia-comum.mp4",
+      "capa": "fila/2027-01-05_reel_relacoes_quem-aparece-num-dia-comum.jpg",
+      "formato": "reel",
+      "pilar": "relacoes",
+      "legenda": "Quem te ama também atrasa, esquece a data e erra o presente.\n\nA gente cobra a surpresa e deixa passar a terça-feira: a pessoa que busca, que espera, que pergunta se você comeu. Data bonita qualquer um acerta. Dia comum, não.\n\nManda para quem aparece no seu dia comum.\n\n— Essência & Foco\n\n#relacionamento #amor #casal #parceria #amorreal",
+      "data": "2027-01-05",
+      "hora": "16:00",
+      "trilha": "Maturidade & Diálogo Honesto",
+      "status": "pendente"
+    },
+    {
+      "id": "S2-03",
+      "arquivo": "fila/2027-01-06_reel_mente_a-ultima-vez-na-rua.mp4",
+      "capa": "fila/2027-01-06_reel_mente_a-ultima-vez-na-rua.jpg",
+      "formato": "reel",
+      "pilar": "mente",
+      "legenda": "Um dia você brincou na rua pela última vez, e ninguém te avisou.\n\nVocê entrou em casa, lavou o pé e foi jantar. Só isso. Quase toda última vez é assim, sem aviso e sem despedida. Por isso vale olhar direito para hoje.\n\nDe que brincadeira você mais sente falta?\n\n— Essência & Foco\n\n#nostalgia #infancia #tempo #presente #reflexao",
+      "data": "2027-01-06",
+      "hora": "20:00",
+      "trilha": "Constância Silenciosa (1% Todo Dia)",
+      "status": "pendente"
+    },
+    {
+      "id": "S2-04",
+      "arquivo": "fila/2027-01-07_reel_disciplina_a-parte-chata.mp4",
+      "capa": "fila/2027-01-07_reel_disciplina_a-parte-chata.jpg",
+      "formato": "reel",
+      "pilar": "disciplina",
+      "legenda": "Todo mundo quer o resultado. Quase ninguém quer a parte chata.\n\nRevisar, repetir, organizar, refazer. Não rende foto e não rende elogio. Só que é ali que o trabalho fica bom. Se hoje só der para fazer uma coisa, faça a que você está evitando.\n\nSalva para abrir antes da próxima tarefa adiada.\n\n— Essência & Foco\n\n#disciplina #produtividade #procrastinacao #trabalho #foco #constancia",
+      "data": "2027-01-07",
+      "hora": "16:00",
+      "trilha": "Execução Silenciosa & Strings",
+      "status": "pendente"
+    },
+    {
+      "id": "S2-05",
+      "arquivo": "fila/2027-01-08_reel_relacoes_dividir-a-casa-e-o-dia.mp4",
+      "capa": "fila/2027-01-08_reel_relacoes_dividir-a-casa-e-o-dia.jpg",
+      "formato": "reel",
+      "pilar": "relacoes",
+      "legenda": "Tem casal que divide a casa e não divide o dia.\n\nFala do boleto, do mercado, de quem busca quem. E passa a semana sem saber que o outro está preocupado. Dez minutos de conversa sem tela resolvem mais do que um jantar caro por mês.\n\nQual foi a última conversa de vocês que não era sobre tarefa?\n\n— Essência & Foco\n\n#casal #relacionamento #dialogo #casamento #comunicacao",
+      "data": "2027-01-08",
+      "hora": "20:00",
+      "trilha": "Harmonia & Conexão Real",
+      "status": "pendente"
+    },
+    {
+      "id": "S2-06",
+      "arquivo": "fila/2027-01-09_reel_relacoes_reciproco-vai-e-volta.mp4",
+      "capa": "fila/2027-01-09_reel_relacoes_reciproco-vai-e-volta.jpg",
+      "formato": "reel",
+      "pilar": "relacoes",
+      "legenda": "Em latim, recíproco era aquilo que vai e volta, como a maré.\n\nNão é fazer conta de quem ligou mais. É perceber se, quando você recua um pouco, alguém vem na sua direção. Relação boa tem esse movimento, mesmo quando um dos dois está cansado.\n\nMarca aqui alguém que também vem até você.\n\n— Essência & Foco\n\n#reciprocidade #relacionamento #amizade #amorproprio #limites",
+      "data": "2027-01-09",
+      "hora": "16:00",
+      "trilha": "Harmonia & Conexão Real",
+      "status": "pendente"
+    },
+    {
+      "id": "S2-07",
+      "arquivo": "fila/2027-01-10_reel_disciplina_chefe-que-so-cobra.mp4",
+      "capa": "fila/2027-01-10_reel_disciplina_chefe-que-so-cobra.jpg",
+      "formato": "reel",
+      "pilar": "disciplina",
+      "legenda": "Chefe que só aparece para cobrar ensina a equipe a esconder o erro.\n\nSe toda má notícia vira bronca, a má notícia para de chegar. Aí o problema cresce no escuro e estoura no pior dia. Perguntar \"o que você precisa para resolver?\" custa menos que procurar culpado.\n\nVocê já trabalhou com alguém que sabia ouvir má notícia?\n\n— Essência & Foco\n\n#lideranca #gestaodepessoas #carreira #equipe #trabalho #chefia",
+      "data": "2027-01-10",
+      "hora": "20:00",
+      "trilha": "Foco Inabalável & Maestria",
+      "status": "pendente"
     }
   ]
 }
